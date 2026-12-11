@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="1a93bbd2-d6d5-4edf-9e59-418490e7d9b9" />
+    <option name="openSessionIds">
+      <list>
+        <option value="281435a9-56fd-44b2-9a0f-a57f0e64c406" />
+        <option value="ec03d7cf-e48d-4823-8503-6230f18acb21" />
+        <option value="1a93bbd2-d6d5-4edf-9e59-418490e7d9b9" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="1a93bbd2-d6d5-4edf-9e59-418490e7d9b9" value="/sessions/314d5eeb-c464-4792-8d54-ee6f41d80d6e" />
+        <entry key="281435a9-56fd-44b2-9a0f-a57f0e64c406" value="/sessions/2d818ea0-8947-4061-8772-a5cb44071d7c" />
+        <entry key="ec03d7cf-e48d-4823-8503-6230f18acb21" value="/sessions/new" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="1a93bbd2-d6d5-4edf-9e59-418490e7d9b9" value="Problema al ejecutar la app" />
+        <entry key="281435a9-56fd-44b2-9a0f-a57f0e64c406" value="Migración de ingredientes de Room a API" />
+        <entry key="ec03d7cf-e48d-4823-8503-6230f18acb21" value="Claude Code" />
+      </map>
+    </option>
+  </component>
+</project>
